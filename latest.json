@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.2.5",
+  "versionCode": 37,
+  "versionName": "0.2.6",
   "url": "https://github.com/iOsa01/pdf-editor-releases/releases/latest/download/pdf-editor-latest.apk",
-  "notes": "تحرير الجداول في ملفات Word وPowerPoint، وتصفية المكتبة حسب نوع الملف، وتحسينات في الماسح الضوئي وإصلاحات عامة.",
-  "sha256": "4ca42962d8f64bf5c83e7288fdfa43b966a4c27a5feea4c5702144edfc30c2f8"
+  "notes": "ميزة «ملاحظاتي» لجمع اقتباساتك وملاحظاتك في مكان واحد، وتحسينات في ملفات Office والقارئ، وإصلاحات عامة.",
+  "sha256": "6d972ff6fc7e273a9cedc5154245ed54aa7746c9c638d5eb596a8a2fdf253ac7"
 }
